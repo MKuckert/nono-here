@@ -55,4 +55,4 @@ if [[ "${1:-}" == "$SANDBOX_COMMAND" ]]; then
     shift
 fi
 
-"$WORKSPACE/.sandbox/start.sh" "$SANDBOX_COMMAND" "$@"
+"$WORKSPACE/.sandbox/start.sh" $SANDBOX_COMMAND "$@"
